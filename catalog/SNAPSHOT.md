@@ -1,15 +1,22 @@
 # DataCore catalog snapshot
 
 Source: https://gateway.datacore.vn/data/group
-Generated: 2026-12-02 00:06 ICT
+Generated: 2027-01-01 14:56 ICT
 
-6 domains, 8 products, 25 datasets.
+6 domains, 9 products, 34 datasets.
 
 ## Economy
 
-### MacroEconomics (2 datasets)
+### MacroEconomics (3 datasets)
 - Gross Domestic Product `gross_domestic_product_dataset_ds`
 - Inflation `inflation_dataset_ds`
+- Currency Exchange Rate `currency_exchange_rates`
+
+### Central Bank (4 datasets)
+- Exchange Rate Daily `exchange_rate_daily`
+- Exchange Rate Monthly `exchange_rate_monthly`
+- Interbank Rate Daily `interbank_rate_daily`
+- Interbank Rate Monthly `interbank_rate_monthly`
 
 ## Location
 
@@ -25,7 +32,7 @@ Generated: 2026-12-02 00:06 ICT
 - VSIC `vsic`
 - VSIC ISIC NAICS NACE `vsic_isic_naics_nace_dataset`
 
-### Stock (7 datasets)
+### Stock (11 datasets)
 - Stock Events `dataset_stock_events`
 - Holder Trading `dataset_holder_trading`
 - Historical Price `dataset_historical_price`
@@ -33,6 +40,10 @@ Generated: 2026-12-02 00:06 ICT
 - Narrative Index `Narrative Index`
 - FGI Index `FGI`
 - VOLATILITY INDEX `volatility_index_dataset`
+- Stock Event v2 `stock_event_v2`
+- Historical Dividends v2 `historical_dividends_v2`
+- Holder Trading v2 `stock_holder_trading_v2`
+- Historical Price v2 `stock_historical_price_v2`
 
 ### Company Fundamentals (2 datasets)
 - Fundamental Annual `fundamental_annual`
